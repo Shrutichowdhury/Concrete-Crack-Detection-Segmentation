@@ -72,16 +72,16 @@ function App() {
             <input name="image" type="file" onChange={changeHandler} accept=".jpeg, .png, .jpg"/>
             <Form.Group className="mb-3">
             <Form.Label>Real width</Form.Label>
-            <Form.Control type="text" placeholder="some number"  onChange={setWidth}/>
+            <Form.Control type="text" defaultValue={width} onChange={setWidth}/>
           </Form.Group>
 
           <Form.Group className="mb-3">
             <Form.Label>Real height</Form.Label>
-            <Form.Control type="text" placeholder="some number" onChange={setHeight}/>
+            <Form.Control type="text" defaultValue={height} onChange={setHeight}/>
           </Form.Group>
           <Form.Group className="mb-3">
             <Form.Label>Measurement unit</Form.Label>
-            <Form.Control type="text" placeholder="some unit" onChange={setUnit}/>
+            <Form.Control type="text" defaultValue={unit} onChange={setUnit}/>
           </Form.Group>
             <Button variant="primary" type="submit">Predict</Button>
           </Form>
