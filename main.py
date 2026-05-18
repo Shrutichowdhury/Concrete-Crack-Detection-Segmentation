@@ -24,7 +24,7 @@ class Parameters(BaseModel):
     init_gain: float = 0.02
     display_sides: int = 1
     num_classes: int = 1
-    gpu_ids: List[int] = [0]
+    gpu_ids: List[int] = []
     isTrain: bool = False
 
 

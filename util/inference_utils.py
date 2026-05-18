@@ -52,7 +52,7 @@ def read_image(bytesImg, dim=(256, 256)):
 
 def create_model(opt, cp_path='pretrained_net_G.pth'):
     model = DeepCrackModel(opt)      # create a model given opt.model and other options
-    checkpoint = torch.load(cp_path)
+    checkpoint = torch.load(cp_path, map_location='cpu')
     if hasattr(model.netG, 'module'):
         model.netG.module.load_state_dict(checkpoint, strict=False)
     else:
