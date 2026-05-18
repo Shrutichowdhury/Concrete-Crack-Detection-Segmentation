@@ -51,7 +51,7 @@ function App() {
       //headers: { 'Content-Type': 'multipart/form-data' }, // DO NOT INCLUDE HEADERS
       body: formData,
   };
-    fetch('/api/predict/'+width+'-' + height +'/' + unit, requestOptions)
+    fetch('/predict/'+width+'-' + height +'/' + unit, requestOptions)
     .then(response => response.json())//.blob())
     .then(data => {
       console.log(data)
