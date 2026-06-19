@@ -37,3 +37,17 @@ vignettes/*.pdf
 
 # R Environment Variables
 .Renviron
+
+# Python
+__pycache__/
+*.py[cod]
+.pythonlibs/
+
+# Large model weight files (use Git LFS or store separately)
+*.pth
+*.pt
+*.ckpt
+*.bin
+
+# Node
+node_modules/
